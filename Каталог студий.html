@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia Mobile — студии</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body data-page="catalog">
+    <header class="app-header">
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Каталог студий</p>
+        </div>
+        <button class="icon-btn" type="button" data-toast="Профиль в разработке" aria-label="Профиль">👤</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <section class="page-head">
+            <p class="page-kicker">Производство</p>
+            <h1>Студии</h1>
+            <form class="search-card" data-search-form role="search">
+                <label class="visually-hidden" for="studioSearch">Поиск студий</label>
+                <input id="studioSearch" type="search" placeholder="MAPPA, ufotable, A-1...">
+                <button class="search-submit" type="submit" aria-label="Найти">🔍</button>
+            </form>
+        </section>
+
+        <!-- Список студий (карточки как на главной) -->
+        <section class="vertical-feed">
+            <a href="Карточка Студии.html" class="feed-card" data-search="mappa студия">
+                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=400&q=80" alt="MAPPA студия">
+                <div>
+                    <strong>MAPPA</strong>
+                    <p>Магическая битва, Chainsaw Man • 42 проекта</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка Студии.html" class="feed-card" data-search="ufotable студия">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=400&q=80" alt="ufotable студия">
+                <div>
+                    <strong>ufotable</strong>
+                    <p>Demon Slayer, Fate • 28 проектов</p>
+                </div>
+                <span>›</span>
+            </a>
+            <!-- Добавь ещё студии по желанию -->
+            <a href="Карточка Студии.html" class="feed-card" data-search="kyoto animation студия">
+                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=400&q=80" alt="Kyoto Animation">
+                <div>
+                    <strong>Kyoto Animation</strong>
+                    <p>Харухи, K-On!, Violet Evergarden • 30+ проектов</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка Студии.html" class="feed-card" data-search="a-1 pictures студия">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=400&q=80" alt="A-1 Pictures">
+                <div>
+                    <strong>A-1 Pictures</strong>
+                    <p>Solo Leveling, Sword Art Online • 100+ проектов</p>
+                </div>
+                <span>›</span>
+            </a>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a class="nav-item" data-nav="home" href="Главная страница.html">
+            <span>⌂</span>
+            <small>Главная</small>
+        </a>
+        <a class="nav-item" data-nav="catalog" href="Каталог аниме.html">
+            <span>▦</span>
+            <small>Каталог</small>
+        </a>
+        <a class="nav-item" data-nav="people" href="Каталог персонажей.html">
+            <span>☆</span>
+            <small>Герои</small>
+        </a>
+        <a class="nav-item" data-nav="news" href="Новости.html">
+            <span>◷</span>
+            <small>Новости</small>
+        </a>
+        <a class="nav-item" data-nav="menu" href="О проекте.html">
+            <span>☰</span>
+            <small>Меню</small>
+        </a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

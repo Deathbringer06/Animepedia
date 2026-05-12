@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — новости индустрии</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="app-header">
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Новости аниме</p>
+        </div>
+        <button class="icon-btn" type="button" data-toast="Профиль в разработке" aria-label="Профиль">👤</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <!-- Заголовок + поиск -->
+        <section class="page-head">
+            <p class="page-kicker">Лента</p>
+            <h1>Новости</h1>
+            <form class="search-card" data-search-form role="search">
+                <label class="visually-hidden" for="newsSearch">Поиск новостей</label>
+                <input id="newsSearch" type="search" placeholder="MAPPA, сезон, релиз...">
+                <button class="search-submit" type="submit" aria-label="Найти">🔍</button>
+            </form>
+        </section>
+
+        <!-- Список новостей -->
+        <section class="list-stack">
+            <article class="list-card forum-card" data-search="mappa тизер новый проект анонс">
+                <span class="score">🔥 1</span>
+                <div class="content">
+                    <strong>MAPPA показала тизер нового проекта</strong>
+                    <p class="card-meta">Сегодня • трейлер уже обсуждают на форуме</p>
+                </div>
+            </article>
+            <article class="list-card forum-card" data-search="топ аниме весенний сезон 2026 рейтинг">
+                <span class="score">⭐ 2</span>
+                <div class="content">
+                    <strong>Топ-10 аниме весеннего сезона</strong>
+                    <p class="card-meta">Вчера • рейтинг пользователей Animepedia</p>
+                </div>
+            </article>
+            <article class="list-card forum-card" data-search="манхва новая глава соло левелинг">
+                <span class="score">📖 3</span>
+                <div class="content">
+                    <strong>Новая глава популярной манхвы</strong>
+                    <p class="card-meta">2 дня назад • карточка обновлена</p>
+                </div>
+            </article>
+            <article class="list-card forum-card" data-search="анонс третий сезон атака титанов">
+                <span class="score">🎬 4</span>
+                <div class="content">
+                    <strong>Анонсирован новый сезон «Атаки титанов»</strong>
+                    <p class="card-meta">3 дня назад • дата выхода известна</p>
+                </div>
+            </article>
+            <article class="list-card forum-card" data-search="дзюдзюцу кайсен фильм синдзюку">
+                <span class="score">🎥 5</span>
+                <div class="content">
+                    <strong>Анонсирован фильм по «Магической битве»</strong>
+                    <p class="card-meta">5 дней назад • трейлер в 2026</p>
+                </div>
+            </article>
+            <article class="list-card forum-card" data-search="ранобэ ориджинал фэнтези новый проект">
+                <span class="score">📚 6</span>
+                <div class="content">
+                    <strong>Новое ранобэ от автора «Фрирен»</strong>
+                    <p class="card-meta">1 неделя назад • экранизация в разработке</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Нижняя навигация -->
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home">
+            <span>⌂</span>
+            <small>Главная</small>
+        </a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog">
+            <span>▦</span>
+            <small>Каталог</small>
+        </a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people">
+            <span>☆</span>
+            <small>Герои</small>
+        </a>
+        <a href="Новости.html" class="nav-item" data-nav="news">
+            <span>◷</span>
+            <small>Новости</small>
+        </a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu">
+            <span>☰</span>
+            <small>Меню</small>
+        </a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

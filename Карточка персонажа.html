@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — карточка персонажа</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <header class="app-header">
+        <a href="Каталог персонажей.html" class="back-btn" aria-label="Назад">←</a>
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Карточка персонажа</p>
+        </div>
+        <button class="icon-btn" type="button" data-favorite aria-label="В избранное">♡</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <!-- Картинка сверху -->
+        <div class="detail-cover">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=900&q=82" alt="Годзё Сатору">
+        </div>
+
+        <!-- Описание снизу -->
+        <div class="detail-info">
+            <p class="page-kicker">Магическая битва</p>
+            <h1>Годзё Сатору</h1>
+            <p class="muted">Сильнейший маг современности, наставник главных героев.</p>
+
+            <div class="meta-grid">
+                <div class="meta-box">
+                    <strong>9.7</strong>
+                    <span class="card-meta">Рейтинг</span>
+                </div>
+                <div class="meta-box">
+                    <strong>28</strong>
+                    <span class="card-meta">Возраст</span>
+                </div>
+                <div class="meta-box">
+                    <strong>Юити</strong>
+                    <span class="card-meta">Сэйю</span>
+                </div>
+                <div class="meta-box">
+                    <strong>Жив</strong>
+                    <span class="card-meta">Статус</span>
+                </div>
+            </div>
+
+            <div class="action-row">
+                <button class="btn-primary" type="button" data-toast="В избранное">❤️ Любимый</button>
+                <a href="Карточка Сэйю.html" class="btn-secondary">🎤 Сэйю</a>
+            </div>
+        </div>
+
+        <!-- О персонаже -->
+        <section class="section">
+            <div class="section-header">
+                <h2>📖 О персонаже</h2>
+            </div>
+            <p>Сатору Годзё — маг особого класса из клана Годзё. Обладает уникальными способностями «Шесть глаз» и «Бесконечность», что делает его практически непобедимым. Несмотря на свою силу, он эксцентричен, любит дурачиться, но при этом предан своим ученикам.</p>
+        </section>
+
+        <!-- Способности -->
+        <section class="section">
+            <div class="section-header">
+                <h2>⚡ Способности</h2>
+            </div>
+            <div class="list-stack">
+                <div class="list-card"><div class="content"><strong>Бесконечность (Infinity)</strong><p class="card-meta">Замедляет любые атаки до бесконечности</p></div></div>
+                <div class="list-card"><div class="content"><strong>Шесть глаз (Six Eyes)</strong><p class="card-meta">Позволяет видеть проклятую энергию</p></div></div>
+                <div class="list-card"><div class="content"><strong>Фиолетовый (Hollow Purple)</strong><p class="card-meta">Сильнейшая атакующая техника</p></div></div>
+            </div>
+        </section>
+
+        <!-- Известные цитаты -->
+        <section class="section">
+            <div class="section-header">
+                <h2>💬 Цитаты</h2>
+            </div>
+            <div class="list-stack">
+                <div class="list-card"><div class="content"><strong>«Во всем небе и земле... только я — Почтенный»</strong></div></div>
+                <div class="list-card"><div class="content"><strong>«Не волнуйтесь. Я — сильнейший»</strong></div></div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home"><span>⌂</span><small>Главная</small></a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog"><span>▦</span><small>Каталог</small></a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people"><span>☆</span><small>Герои</small></a>
+        <a href="Новости.html" class="nav-item" data-nav="news"><span>◷</span><small>Новости</small></a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu"><span>☰</span><small>Меню</small></a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

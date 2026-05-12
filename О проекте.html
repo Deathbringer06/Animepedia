@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — о проекте</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="app-header">
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">О проекте</p>
+        </div>
+        <button class="icon-btn" type="button" data-toast="Профиль в разработке" aria-label="Профиль">👤</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <!-- Заголовок -->
+        <section class="page-head">
+            <p class="page-kicker">Animepedia</p>
+            <h1>О проекте</h1>
+            <p>Мобильная энциклопедия аниме, манги и персонажей</p>
+        </section>
+
+        <!-- Информация -->
+        <section class="section">
+            <div class="section-header">
+                <h2>📖 Наша миссия</h2>
+            </div>
+            <p style="margin-bottom: 16px;">Animepedia — это энциклопедия, созданная для фанатов аниме. Мы собираем информацию о тайтлах, персонажах, студиях и сэйю в одном месте.</p>
+            <p>Проект развивается силами сообщества и всегда открыт для новых идей.</p>
+        </section>
+
+        <!-- Настройки доступности -->
+        <section class="section">
+            <div class="section-header">
+                <div>
+                    <p class="page-kicker">WCAG 2.2</p>
+                    <h2>Доступность</h2>
+                </div>
+            </div>
+            <div class="settings">
+                <label class="setting-row">
+                    <span>
+                        <strong>🔤 Крупный текст</strong>
+                        <small>Увеличивает читаемость для слабовидящих</small>
+                    </span>
+                    <input id="largeTextToggle" type="checkbox">
+                </label>
+                <label class="setting-row">
+                    <span>
+                        <strong>🌓 Высокий контраст</strong>
+                        <small>Для яркого солнца и слабого зрения</small>
+                    </span>
+                    <input id="contrastToggle" type="checkbox">
+                </label>
+            </div>
+        </section>
+
+        <!-- Быстрый доступ к разделам -->
+        <section class="section">
+            <div class="section-header">
+                <h2>📚 Разделы</h2>
+            </div>
+            <div class="card-grid">
+                <a href="Каталог студий.html" class="mini-card">
+                    <span class="tag">Студии</span>
+                    <p class="card-title">Аниме-студии</p>
+                    <p class="card-meta">MAPPA, ufotable, Kyoto</p>
+                </a>
+                <a href="Каталог Сейю.html" class="mini-card">
+                    <span class="tag">Голоса</span>
+                    <p class="card-title">Сэйю</p>
+                    <p class="card-meta">Актёры озвучивания</p>
+                </a>
+                <a href="Каталог Форума.html" class="mini-card">
+                    <span class="tag">Сообщество</span>
+                    <p class="card-title">Форум</p>
+                    <p class="card-meta">Обсуждения и темы</p>
+                </a>
+                <a href="Статья Wiki.html" class="mini-card">
+                    <span class="tag">Wiki</span>
+                    <p class="card-title">Статьи</p>
+                    <p class="card-meta">Гайды и правила</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Версия -->
+        <div style="text-align: center; padding: 20px 0; color: var(--text-secondary); font-size: 0.7rem;">
+            <p>Animepedia Mobile v2.0</p>
+            <p>Соответствует стандартам WCAG 2.2, Apple HIG, Material Design 3</p>
+        </div>
+    </main>
+
+    <!-- Нижняя навигация -->
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home">
+            <span>⌂</span>
+            <small>Главная</small>
+        </a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog">
+            <span>▦</span>
+            <small>Каталог</small>
+        </a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people">
+            <span>☆</span>
+            <small>Герои</small>
+        </a>
+        <a href="Новости.html" class="nav-item" data-nav="news">
+            <span>◷</span>
+            <small>Новости</small>
+        </a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu">
+            <span>☰</span>
+            <small>Меню</small>
+        </a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+
+    <!-- Дополнительный CSS для настроек -->
+    <style>
+        /* Высокий контраст */
+        body.a11y-high-contrast {
+            background: #000 !important;
+            color: #fff !important;
+        }
+        body.a11y-high-contrast .app-header,
+        body.a11y-high-contrast .bottom-nav,
+        body.a11y-high-contrast .section,
+        body.a11y-high-contrast .poster-card,
+        body.a11y-high-contrast .list-card,
+        body.a11y-high-contrast .mini-card {
+            background: #111 !important;
+            color: #fff !important;
+            border-color: #ff0 !important;
+        }
+        body.a11y-high-contrast a,
+        body.a11y-high-contrast .brand {
+            color: #ff0 !important;
+        }
+        body.a11y-high-contrast .chip {
+            background: #333 !important;
+            color: #fff !important;
+        }
+        body.a11y-high-contrast .chip.is-active {
+            background: #ff0 !important;
+            color: #000 !important;
+        }
+    </style>
+</body>
+</html>

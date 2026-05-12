@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — карточка аниме</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <header class="app-header">
+        <a href="Каталог аниме.html" class="back-btn" aria-label="Назад">←</a>
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Карточка аниме</p>
+        </div>
+        <button class="icon-btn" type="button" data-favorite aria-label="В избранное">♡</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <!-- Картинка сверху -->
+        <div class="detail-cover">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=82" alt="Постер аниме">
+        </div>
+
+        <!-- Описание снизу -->
+        <div class="detail-info">
+            <p class="page-kicker">TV-сериал • 2024</p>
+            <h1>Поднятие уровня в одиночку</h1>
+            <p class="muted">Охотник низкого ранга получает систему прокачки и становится сильнейшим.</p>
+
+            <!-- Характеристики сеткой -->
+            <div class="meta-grid">
+                <div class="meta-box">
+                    <strong>9.5</strong>
+                    <span class="card-meta">Рейтинг</span>
+                </div>
+                <div class="meta-box">
+                    <strong>12</strong>
+                    <span class="card-meta">Серий</span>
+                </div>
+                <div class="meta-box">
+                    <strong>A-1</strong>
+                    <span class="card-meta">Студия</span>
+                </div>
+                <div class="meta-box">
+                    <strong>Экшен</strong>
+                    <span class="card-meta">Жанр</span>
+                </div>
+            </div>
+
+            <!-- Кнопки действий -->
+            <div class="action-row">
+                <button class="btn-primary" type="button" data-toast="Добавлено в список">📺 Смотреть</button>
+                <button class="round-btn" type="button" data-favorite aria-label="В избранное">♡</button>
+            </div>
+        </div>
+
+        <!-- Связанные персонажи -->
+        <section class="section">
+            <div class="section-header">
+                <h2>⭐ Персонажи</h2>
+                <a href="Каталог персонажей.html" class="section-link">Все →</a>
+            </div>
+            <div class="list-stack">
+                <a href="Карточка персонажа.html" class="list-card" data-search="сон джин-у">
+                    <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=120&q=80" alt="Сон Джин-у">
+                    <div class="content">
+                        <strong>Сон Джин-у</strong>
+                        <p class="card-meta">Главный герой</p>
+                    </div>
+                    <span class="score">⭐ 9.6</span>
+                </a>
+                <a href="Карточка персонажа.html" class="list-card" data-search="ча хэ-ин">
+                    <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=120&q=80" alt="Ча Хэ-ин">
+                    <div class="content">
+                        <strong>Ча Хэ-ин</strong>
+                        <p class="card-meta">S-ранг охотник</p>
+                    </div>
+                    <span class="score">⭐ 9.3</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Синопсис -->
+        <section class="section">
+            <div class="section-header">
+                <h2>📖 Сюжет</h2>
+            </div>
+            <p>Десять лет назад открылись врата в другие миры. Охотники сражаются с монстрами, но Сон Джин-у — слабейший из них. После смертельной миссии он получает уникальную систему, которая позволяет ему прокачиваться как в игре. Так начинается его путь к вершине.</p>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home"><span>⌂</span><small>Главная</small></a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog"><span>▦</span><small>Каталог</small></a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people"><span>☆</span><small>Герои</small></a>
+        <a href="Новости.html" class="nav-item" data-nav="news"><span>◷</span><small>Новости</small></a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu"><span>☰</span><small>Меню</small></a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

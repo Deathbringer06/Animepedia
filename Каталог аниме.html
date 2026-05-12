@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — каталог аниме</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="app-header">
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Каталог аниме</p>
+        </div>
+        <button class="icon-btn" type="button" data-toast="Профиль в разработке" aria-label="Профиль">👤</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <!-- Заголовок + поиск -->
+        <section class="page-head">
+            <p class="page-kicker">Каталог</p>
+            <h1>Аниме</h1>
+            <form class="search-card" data-search-form role="search">
+                <label class="visually-hidden" for="animeSearch">Поиск аниме</label>
+                <input id="animeSearch" type="search" placeholder="Название, жанр, студия...">
+                <button class="search-submit" type="submit" aria-label="Найти">🔍</button>
+            </form>
+        </section>
+
+        <!-- Фильтры (чипсы) -->
+        <div class="chip-row" data-filter-group="[data-kind]">
+            <button class="chip is-active" type="button" data-filter="all">Все</button>
+            <button class="chip" type="button" data-filter="season">Сезон</button>
+            <button class="chip" type="button" data-filter="classic">Классика</button>
+            <button class="chip" type="button" data-filter="movie">Фильмы</button>
+        </div>
+
+        <!-- Вертикальные карточки (как на главной) -->
+        <section class="vertical-feed">
+            <a href="Аниме Карточка.html" class="feed-card" data-kind="season" data-search="поднятие уровня одиночку solo leveling">
+                <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=400&q=80" alt="Постер Поднятие уровня">
+                <div>
+                    <strong>Поднятие уровня</strong>
+                    <p>TV-сериал • Экшен • рейтинг 9.5</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Аниме Карточка.html" class="feed-card" data-kind="season" data-search="магическая битва дзюдзюцу">
+                <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=400&q=80" alt="Постер Магическая битва">
+                <div>
+                    <strong>Магическая битва</strong>
+                    <p>TV-сериал • Сёнэн • рейтинг 9.4</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Аниме Карточка.html" class="feed-card" data-kind="classic" data-search="атака титанов драма">
+                <img src="https://images.unsplash.com/photo-1601850494422-3cf14624b0b3?auto=format&fit=crop&w=400&q=80" alt="Постер Атака титанов">
+                <div>
+                    <strong>Атака титанов</strong>
+                    <p>TV-сериал • Драма • рейтинг 9.3</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Аниме Карточка.html" class="feed-card" data-kind="movie" data-search="твоё имя фильм романтика">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=400&q=80" alt="Постер Твоё имя">
+                <div>
+                    <strong>Твоё имя</strong>
+                    <p>Фильм • Романтика • рейтинг 9.1</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Аниме Карточка.html" class="feed-card" data-kind="season" data-search="фрирен фэнтези">
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=400&q=80" alt="Постер Фрирен">
+                <div>
+                    <strong>Фрирен</strong>
+                    <p>TV-сериал • Фэнтези • рейтинг 9.2</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Аниме Карточка.html" class="feed-card" data-kind="movie" data-search="дитя погоды фильм">
+                <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=400&q=80" alt="Постер Дитя погоды">
+                <div>
+                    <strong>Дитя погоды</strong>
+                    <p>Фильм • Драма • рейтинг 9.0</p>
+                </div>
+                <span>›</span>
+            </a>
+        </section>
+    </main>
+
+    <!-- Нижняя навигация -->
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home">
+            <span>⌂</span>
+            <small>Главная</small>
+        </a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog">
+            <span>▦</span>
+            <small>Каталог</small>
+        </a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people">
+            <span>☆</span>
+            <small>Герои</small>
+        </a>
+        <a href="Новости.html" class="nav-item" data-nav="news">
+            <span>◷</span>
+            <small>Новости</small>
+        </a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu">
+            <span>☰</span>
+            <small>Меню</small>
+        </a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

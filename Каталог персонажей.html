@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — персонажи</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="app-header">
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Каталог персонажей</p>
+        </div>
+        <button class="icon-btn" type="button" data-toast="Профиль в разработке" aria-label="Профиль">👤</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <!-- Заголовок + поиск -->
+        <section class="page-head">
+            <p class="page-kicker">Герои</p>
+            <h1>Персонажи</h1>
+            <form class="search-card" data-search-form role="search">
+                <label class="visually-hidden" for="charSearch">Поиск персонажей</label>
+                <input id="charSearch" type="search" placeholder="Годзё, Фрирен, Эрен...">
+                <button class="search-submit" type="submit" aria-label="Найти">🔍</button>
+            </form>
+        </section>
+
+        <!-- Фильтры (чипсы) -->
+        <div class="chip-row" data-filter-group="[data-kind]">
+            <button class="chip is-active" type="button" data-filter="all">Все</button>
+            <button class="chip" type="button" data-filter="hero">Герои</button>
+            <button class="chip" type="button" data-filter="villain">Антагонисты</button>
+            <button class="chip" type="button" data-filter="top">Топ</button>
+        </div>
+
+        <!-- Список персонажей (карточки как на главной) -->
+        <section class="vertical-feed">
+            <a href="Карточка персонажа.html" class="feed-card" data-kind="top" data-search="годзё сатору магическая битва">
+                <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=400&q=80" alt="Годзё Сатору">
+                <div>
+                    <strong>Годзё Сатору</strong>
+                    <p>Магическая битва • рейтинг 9.7</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка персонажа.html" class="feed-card" data-kind="hero" data-search="фрирен эльфийка маг">
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=400&q=80" alt="Фрирен">
+                <div>
+                    <strong>Фрирен</strong>
+                    <p>Фэнтези • рейтинг 9.4</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка персонажа.html" class="feed-card" data-kind="villain" data-search="эрен йегер атака титанов">
+                <img src="https://images.unsplash.com/photo-1590796583326-afd3bb20d22d?auto=format&fit=crop&w=400&q=80" alt="Эрен Йегер">
+                <div>
+                    <strong>Эрен Йегер</strong>
+                    <p>Атака титанов • рейтинг 9.5</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка персонажа.html" class="feed-card" data-kind="hero" data-search="сон джин-у соло левелинг">
+                <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=400&q=80" alt="Сон Джин-у">
+                <div>
+                    <strong>Сон Джин-у</strong>
+                    <p>Поднятие уровня • рейтинг 9.6</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка персонажа.html" class="feed-card" data-kind="villain" data-search="сукуна дзюдзюцу">
+                <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=400&q=80" alt="Рёмэн Сукуна">
+                <div>
+                    <strong>Рёмэн Сукуна</strong>
+                    <p>Магическая битва • рейтинг 9.6</p>
+                </div>
+                <span>›</span>
+            </a>
+        </section>
+    </main>
+
+    <!-- Нижняя навигация -->
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home">
+            <span>⌂</span>
+            <small>Главная</small>
+        </a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog">
+            <span>▦</span>
+            <small>Каталог</small>
+        </a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people">
+            <span>☆</span>
+            <small>Герои</small>
+        </a>
+        <a href="Новости.html" class="nav-item" data-nav="news">
+            <span>◷</span>
+            <small>Новости</small>
+        </a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu">
+            <span>☰</span>
+            <small>Меню</small>
+        </a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

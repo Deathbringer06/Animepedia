@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — карточка манги</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <header class="app-header">
+        <a href="Каталог манги.html" class="back-btn" aria-label="Назад">←</a>
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Карточка манги</p>
+        </div>
+        <button class="icon-btn" type="button" data-favorite aria-label="В избранное">♡</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <article class="detail-cover">
+            <img src="https://images.unsplash.com/photo-1526243741027-444d633d7365?auto=format&fit=crop&w=900&q=82" alt="Обложка манги">
+            <div class="detail-info">
+                <p class="page-kicker">Манхва • Завершено</p>
+                <h1>Solo Leveling</h1>
+                <p class="muted">История охотника Сон Джин-у, который получает систему прокачки и становится сильнейшим.</p>
+                <div class="meta-grid">
+                    <div class="meta-box"><strong>9.5</strong><span class="card-meta">Рейтинг</span></div>
+                    <div class="meta-box"><strong>179</strong><span class="card-meta">Глав</span></div>
+                    <div class="meta-box"><strong>Экшен</strong><span class="card-meta">Жанр</span></div>
+                    <div class="meta-box"><strong>Манхва</strong><span class="card-meta">Тип</span></div>
+                </div>
+                <div class="action-row">
+                    <button class="btn-primary" type="button" data-toast="Читать на сайте">📖 Читать</button>
+                    <button class="round-btn" type="button" data-favorite aria-label="В избранное">♡</button>
+                </div>
+            </div>
+        </article>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>📖 Синопсис</h2>
+            </div>
+            <p>Десять лет назад открылись врата, соединяющие мир людей с миром монстров. Охотники сражаются за выживание, но Сон Джин-у — слабейший из них. После смертельной миссии он получает уникальную систему, которая позволяет ему прокачиваться как в игре. Так начинается его путь к вершине.</p>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>📊 Информация</h2>
+            </div>
+            <div class="list-stack">
+                <div class="list-card"><span class="score">Автор</span><div class="content"><strong>Chugong</strong><p class="card-meta">Оригинальный роман</p></div></div>
+                <div class="list-card"><span class="score">Иллюстратор</span><div class="content"><strong>Dubu (REDICE Studio)</strong><p class="card-meta">Манхва-адаптация</p></div></div>
+                <div class="list-card"><span class="score">Годы выпуска</span><div class="content"><strong>2018 — 2021</strong><p class="card-meta">3 года</p></div></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>🎬 Экранизация</h2>
+            </div>
+            <div class="list-card">
+                <span class="score">⭐</span>
+                <div class="content">
+                    <strong>Аниме-адаптация</strong>
+                    <p class="card-meta">Студия A-1 Pictures • 1-й сезон вышел в 2024, 2-й сезон анонсирован</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home"><span>⌂</span><small>Главная</small></a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog"><span>▦</span><small>Каталог</small></a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people"><span>☆</span><small>Герои</small></a>
+        <a href="Новости.html" class="nav-item" data-nav="news"><span>◷</span><small>Новости</small></a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu"><span>☰</span><small>Меню</small></a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

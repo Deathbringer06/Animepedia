@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia Mobile — сэйю</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body data-page="catalog">
+    <header class="app-header">
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Каталог сэйю</p>
+        </div>
+        <button class="icon-btn" type="button" data-toast="Профиль в разработке" aria-label="Профиль">👤</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <section class="page-head">
+            <p class="page-kicker">Голоса</p>
+            <h1>Сэйю</h1>
+            <form class="search-card" data-search-form role="search">
+                <label class="visually-hidden" for="seiyuSearch">Поиск сэйю</label>
+                <input id="seiyuSearch" type="search" placeholder="Юки Кадзи, Дзюнъити...">
+                <button class="search-submit" type="submit" aria-label="Найти">🔍</button>
+            </form>
+        </section>
+
+        <!-- Список сэйю (карточки как на главной) -->
+        <section class="vertical-feed">
+            <a href="Карточка Сэйю.html" class="feed-card" data-search="юки кадзи сэйю">
+                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=400&q=80" alt="Юки Кадзи">
+                <div>
+                    <strong>Юки Кадзи</strong>
+                    <p>Эрен Йегер, Мелиодас • рейтинг 9.4</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка Сэйю.html" class="feed-card" data-search="дзюнъити сувабэ">
+                <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=400&q=80" alt="Дзюнъити Сувабэ">
+                <div>
+                    <strong>Дзюнъити Сувабэ</strong>
+                    <p>Сукуна, Айзава • рейтинг 9.2</p>
+                </div>
+                <span>›</span>
+            </a>
+            <!-- Добавь ещё сэйю по желанию -->
+            <a href="Карточка Сэйю.html" class="feed-card" data-search="саори хайями сэйю">
+                <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=400&q=80" alt="Саори Хайями">
+                <div>
+                    <strong>Саори Хайями</strong>
+                    <p>Юкино, Шинобу • рейтинг 9.3</p>
+                </div>
+                <span>›</span>
+            </a>
+            <a href="Карточка Сэйю.html" class="feed-card" data-search="мию ирино сэйю">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=400&q=80" alt="Мию Ирино">
+                <div>
+                    <strong>Мию Ирино</strong>
+                    <p>Эмилия, Аска • рейтинг 9.1</p>
+                </div>
+                <span>›</span>
+            </a>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a class="nav-item" data-nav="home" href="Главная страница.html">
+            <span>⌂</span>
+            <small>Главная</small>
+        </a>
+        <a class="nav-item" data-nav="catalog" href="Каталог аниме.html">
+            <span>▦</span>
+            <small>Каталог</small>
+        </a>
+        <a class="nav-item" data-nav="people" href="Каталог персонажей.html">
+            <span>☆</span>
+            <small>Герои</small>
+        </a>
+        <a class="nav-item" data-nav="news" href="Новости.html">
+            <span>◷</span>
+            <small>Новости</small>
+        </a>
+        <a class="nav-item" data-nav="menu" href="О проекте.html">
+            <span>☰</span>
+            <small>Меню</small>
+        </a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>

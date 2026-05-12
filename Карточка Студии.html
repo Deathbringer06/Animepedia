@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FFF2E0">
+    <title>Animepedia — карточка студии</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <header class="app-header">
+        <a href="Каталог студий.html" class="back-btn" aria-label="Назад">←</a>
+        <div>
+            <a class="brand" href="Главная страница.html">Anime<span>pedia</span></a>
+            <p class="header-subtitle">Карточка студии</p>
+        </div>
+        <button class="icon-btn" type="button" data-favorite aria-label="В избранное">♡</button>
+    </header>
+
+    <main id="mainContent" class="app-shell">
+        <article class="detail-cover">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=82" alt="MAPPA студия">
+            <div class="detail-info">
+                <p class="page-kicker">Аниме-студия</p>
+                <h1>MAPPA</h1>
+                <p class="muted">Японская студия анимации, основанная в 2011 году бывшим продюсером Madhouse Масао Маруямой.</p>
+                <div class="meta-grid">
+                    <div class="meta-box"><strong>2011</strong><span class="card-meta">Основана</span></div>
+                    <div class="meta-box"><strong>42+</strong><span class="card-meta">Проекта</span></div>
+                    <div class="meta-box"><strong>Токио</strong><span class="card-meta">Локация</span></div>
+                    <div class="meta-box"><strong>9.2</strong><span class="card-meta">Оценка</span></div>
+                </div>
+                <div class="action-row">
+                    <a href="Каталог аниме.html" class="btn-primary">🎬 Смотреть работы</a>
+                </div>
+            </div>
+        </article>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>🏆 Известные тайтлы</h2>
+            </div>
+            <div class="list-stack">
+                <div class="list-card"><div class="content"><strong>Магическая битва (Jujutsu Kaisen)</strong><p class="card-meta">2020 • Сёнэн • ⭐ 9.4</p></div></div>
+                <div class="list-card"><div class="content"><strong>Человек-бензопила (Chainsaw Man)</strong><p class="card-meta">2022 • Экшен • ⭐ 9.3</p></div></div>
+                <div class="list-card"><div class="content"><strong>Атака титанов (Final Season)</strong><p class="card-meta">2020-2023 • Драма • ⭐ 9.5</p></div></div>
+                <div class="list-card"><div class="content"><strong>Юрий на льду (Yuri!!! on ICE)</strong><p class="card-meta">2016 • Спорт • ⭐ 8.9</p></div></div>
+                <div class="list-card"><div class="content"><strong>Дорохедоро (Dorohedoro)</strong><p class="card-meta">2020 • Тёмное фэнтези • ⭐ 8.7</p></div></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>📊 О студии</h2>
+            </div>
+            <div class="list-stack">
+                <div class="list-card"><span class="score">Основатели</span><div class="content"><strong>Масао Маруяма</strong><p class="card-meta">Экс-продюсер Madhouse</p></div></div>
+                <div class="list-card"><span class="score">Сотрудники</span><div class="content"><strong>~300 человек</strong><p class="card-meta">По состоянию на 2024 год</p></div></div>
+                <div class="list-card"><span class="score">Сайт</span><div class="content"><strong>mappa.co.jp</strong><p class="card-meta">Официальный сайт</p></div></div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+        <a href="Главная страница.html" class="nav-item" data-nav="home"><span>⌂</span><small>Главная</small></a>
+        <a href="Каталог аниме.html" class="nav-item" data-nav="catalog"><span>▦</span><small>Каталог</small></a>
+        <a href="Каталог персонажей.html" class="nav-item" data-nav="people"><span>☆</span><small>Герои</small></a>
+        <a href="Новости.html" class="nav-item" data-nav="news"><span>◷</span><small>Новости</small></a>
+        <a href="О проекте.html" class="nav-item" data-nav="menu"><span>☰</span><small>Меню</small></a>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="mobile.js"></script>
+</body>
+</html>
